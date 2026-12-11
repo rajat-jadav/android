@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tf_bg">
+
+    <RelativeLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/tf_surface"
+        android:elevation="3dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/tvLogoMark"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_logo_mark_small"
+            android:gravity="center"
+            android:text="TF"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="10dp"
+            android:layout_toEndOf="@id/tvLogoMark"
+            android:text="TaskFlow"
+            android:textColor="@color/tf_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_button_outline"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:stateListAnimator="@null"
+            android:text="Log out"
+            android:textAllCaps="false"
+            android:textColor="@color/tf_text"
+            android:textSize="13sp" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topBar">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome"
+                android:textColor="@color/tf_text"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tvWelcome"
+                android:layout_marginTop="2dp"
+                android:text="Here is where things stand today."
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <View
+                android:id="@+id/anchor"
+                android:layout_width="1dp"
+                android:layout_height="1dp"
+                android:layout_below="@id/tvSub"
+                android:layout_centerHorizontal="true"
+                android:visibility="invisible" />
+
+        <RelativeLayout
+            android:id="@+id/card_Total"
+            android:layout_width="match_parent"
+            android:layout_toStartOf="@id/anchor"
+            android:layout_marginEnd="6dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvSub"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/lbl_Total"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Tasks"
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lbl_Total"
+                android:layout_marginTop="4dp"
+                android:text="0"
+                android:textColor="@color/tf_primary"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/card_Pending"
+            android:layout_width="match_parent"
+            android:layout_toEndOf="@id/anchor"
+            android:layout_marginStart="6dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvSub"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/lbl_Pending"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pending"
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvPending"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lbl_Pending"
+                android:layout_marginTop="4dp"
+                android:text="0"
+                android:textColor="@color/tf_warning"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/card_InProgress"
+            android:layout_width="match_parent"
+            android:layout_toStartOf="@id/anchor"
+            android:layout_marginEnd="6dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_Total"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/lbl_InProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In Progress"
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvInProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lbl_InProgress"
+                android:layout_marginTop="4dp"
+                android:text="0"
+                android:textColor="@color/tf_info"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/card_Completed"
+            android:layout_width="match_parent"
+            android:layout_toEndOf="@id/anchor"
+            android:layout_marginStart="6dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_Pending"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/lbl_Completed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Completed"
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvCompleted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lbl_Completed"
+                android:layout_marginTop="4dp"
+                android:text="0"
+                android:textColor="@color/tf_success"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/card_Overdue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_InProgress"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/lbl_Overdue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Overdue"
+                android:textColor="@color/tf_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvOverdue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lbl_Overdue"
+                android:layout_marginTop="4dp"
+                android:text="0"
+                android:textColor="@color/tf_danger"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.TaskFlow" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="colorPrimary">@color/tf_primary</item>
+        <item name="colorPrimaryDark">@color/tf_primary_dark</item>
+        <item name="colorAccent">@color/tf_accent</item>
+        <item name="colorSecondary">@color/tf_accent</item>
+        <item name="android:statusBarColor">@color/tf_primary_dark</item>
+        <item name="android:windowBackground">@color/tf_bg</item>
+        <item name="android:textColorPrimary">@color/tf_text</item>
+    </style>
+</resources>
