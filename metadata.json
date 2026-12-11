@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "Team task manager for supervisors and employees to assign tasks, track progress, and share status updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

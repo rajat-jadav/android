@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tf_primary">#4338CA</color>
+    <color name="tf_primary_dark">#3730A3</color>
+    <color name="tf_primary_soft">#EEF0FF</color>
+    <color name="tf_accent">#0D9488</color>
+    <color name="tf_accent_soft">#E6F7F5</color>
+    <color name="tf_bg">#F5F7FB</color>
+    <color name="tf_surface">#FFFFFF</color>
+    <color name="tf_border">#E3E8F0</color>
+    <color name="tf_text">#14203A</color>
+    <color name="tf_muted">#5A678A</color>
+    <color name="tf_success">#157347</color>
+    <color name="tf_success_soft">#E8F6EF</color>
+    <color name="tf_warning">#B45309</color>
+    <color name="tf_warning_soft">#FEF3C7</color>
+    <color name="tf_danger">#B42318</color>
+    <color name="tf_danger_soft">#FEE4E2</color>
+    <color name="tf_info">#0E7490</color>
+    <color name="tf_info_soft">#E0F2FE</color>
+    <color name="white">#FFFFFF</color>
+</resources>
